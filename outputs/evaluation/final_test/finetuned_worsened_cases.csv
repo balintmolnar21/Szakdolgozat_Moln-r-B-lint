@@ -119,52 +119,52 @@ Csak erős baloldal tudja képviselni a magyar vidéket.
 
 Erős baloldal!
 Erős magyar vidék! 💙","A képen kültéri, téli környezetben két férfi beszélget egy idősebb nővel. Az egyik férfi szórólapot tart a kezében. A jelenet személyes választói találkozást, vidéki kampányhelyzetet és nyugdíjasokat érintő társadalmi témát sugall.",,Képes poszt; a kép tartalma manuális szöveges leírásként kerül tárolásra.,,,,,,,,,,,,negative,0.47475767135620117,positive,0.7613343000411987,positive,True,False,False,False,True,False,True,False,False
-P6,Fényképes/szöveges poszt,P6K9,"Ingyen busz + drágább parkolás… egyik zseb, másik zseb 😅",neutral,,szintetikus komment,"A fiatalok közlekedése ne a család pénztárcáján múljon. 🚌
+P6,Fényképes/szöveges poszt,P6K9,"Ingyen busz + drágább parkolás… egyik zseb, másik zseb 😅",neutral,,,"A fiatalok közlekedése ne a család pénztárcáján múljon. 🚌
 
 Azt javaslom, hogy 18 éves kor alatt legyen ingyenes a helyi buszközlekedés. A kieső bevétel egy részét a belvárosi parkolási díjak emeléséből lehetne fedezni.
 
 Kevesebb autó, több lehetőség a fiataloknak. Szerintem ez egy igazságos csere. 👍","A képen egy helyi autóbusz látható egy városi megállóban, mellette több fiatal várakozik hátizsákkal. A kép a közösségi közlekedést, a diákok mindennapi utazását és a városi mobilitást hangsúlyozza.",,Képes/szöveges poszt; az ingyenes helyi közlekedés támogatásáról szóló álláspont.,,,,,,,,,,,,neutral,0.5404011011123657,negative,0.9640671014785767,negative,True,False,False,False,True,False,True,False,False
-P7,Szöveges poszt,P7K2,Végre a tanárnak nem egy kijelzővel kell versenyeznie. 👏,positive,,szintetikus komment,"Tanítási időben a telefon helye ne a padon legyen. 📵
+P7,Szöveges poszt,P7K2,Végre a tanárnak nem egy kijelzővel kell versenyeznie. 👏,positive,,,"Tanítási időben a telefon helye ne a padon legyen. 📵
 
 Támogatom, hogy az iskolákban a diákok a tanítás kezdetén zárt szekrényben helyezzék el a mobiltelefonjukat, és csak indokolt esetben használhassák azt.
 
 A figyelem az órán legyen, ne a kijelzőn.",,,Szöveges poszt; az iskolai mobiltelefon-használat korlátozását támogatja.,,,,,,,,,,,,positive,0.6417571306228638,negative,0.9431477785110474,negative,True,False,False,False,True,False,True,False,False
-P7,Szöveges poszt,P7K8,"Én is túléltem suli alatt telefon nélkül, de azért a világ nem állt meg 2005-ben. 🤷‍♂️",neutral,,szintetikus komment,"Tanítási időben a telefon helye ne a padon legyen. 📵
+P7,Szöveges poszt,P7K8,"Én is túléltem suli alatt telefon nélkül, de azért a világ nem állt meg 2005-ben. 🤷‍♂️",neutral,,,"Tanítási időben a telefon helye ne a padon legyen. 📵
 
 Támogatom, hogy az iskolákban a diákok a tanítás kezdetén zárt szekrényben helyezzék el a mobiltelefonjukat, és csak indokolt esetben használhassák azt.
 
 A figyelem az órán legyen, ne a kijelzőn.",,,Szöveges poszt; az iskolai mobiltelefon-használat korlátozását támogatja.,,,,,,,,,,,,neutral,0.5904058814048767,positive,0.48669591546058655,neutral,True,False,True,False,True,False,False,True,False
-P7,Szöveges poszt,P7K10,"Na, ebből lesz még szülői értekezletes vita rendesen 😅",neutral,,szintetikus komment,"Tanítási időben a telefon helye ne a padon legyen. 📵
+P7,Szöveges poszt,P7K10,"Na, ebből lesz még szülői értekezletes vita rendesen 😅",neutral,,,"Tanítási időben a telefon helye ne a padon legyen. 📵
 
 Támogatom, hogy az iskolákban a diákok a tanítás kezdetén zárt szekrényben helyezzék el a mobiltelefonjukat, és csak indokolt esetben használhassák azt.
 
 A figyelem az órán legyen, ne a kijelzőn.",,,Szöveges poszt; az iskolai mobiltelefon-használat korlátozását támogatja.,,,,,,,,,,,,neutral,0.36902695894241333,negative,0.9764716029167175,negative,True,False,False,False,True,False,True,False,False
-P9,Videós poszt,P9K8,"Nekem tetszik a sétálós rész, de az esős novemberben már kevésbé látom magam előtt. 🤷",neutral,,szintetikus komment,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
+P9,Videós poszt,P9K8,"Nekem tetszik a sétálós rész, de az esős novemberben már kevésbé látom magam előtt. 🤷",neutral,,,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
 
 A belvárosi főtér szombaton és vasárnap legyen részben autómentes: több terasz, több zöldfelület, több hely a gyalogosoknak és a családoknak.
 
 Nem az autósok ellen, hanem egy élhetőbb városért.",,"A videó egy forgalmas belvárosi főteret mutat, majd vizualizációval vagy vágóképekkel azt, hogyan nézne ki ugyanaz a tér kevesebb autóval, több fával, padokkal, teraszokkal és gyalogosokkal. A narráció a hétvégi részleges autómentesítés mellett érvel.",Videós poszt; a hétvégi részleges autómentes főtér ötletét támogatja.,,,,,,,,,,,,neutral,0.6617621779441833,negative,0.4928848147392273,neutral,True,False,True,False,True,False,False,True,False
-P9,Videós poszt,P9K9,"300 méter nem sok, kivéve amikor két kisgyerekkel és három szatyorral mész 😅",neutral,,szintetikus komment,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
+P9,Videós poszt,P9K9,"300 méter nem sok, kivéve amikor két kisgyerekkel és három szatyorral mész 😅",neutral,,,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
 
 A belvárosi főtér szombaton és vasárnap legyen részben autómentes: több terasz, több zöldfelület, több hely a gyalogosoknak és a családoknak.
 
 Nem az autósok ellen, hanem egy élhetőbb városért.",,"A videó egy forgalmas belvárosi főteret mutat, majd vizualizációval vagy vágóképekkel azt, hogyan nézne ki ugyanaz a tér kevesebb autóval, több fával, padokkal, teraszokkal és gyalogosokkal. A narráció a hétvégi részleges autómentesítés mellett érvel.",Videós poszt; a hétvégi részleges autómentes főtér ötletét támogatja.,,,,,,,,,,,,neutral,0.605889081954956,negative,0.7870979905128479,negative,True,False,False,False,True,False,True,False,False
-P10,Fényképes/szöveges poszt,P10K4,"A saját tulajdonom után még külön büntetőadót is? Kösz, nem.",negative,,szintetikus komment,"Lakások állnak üresen, miközben sokan alig találnak megfizethető albérletet. 🏠
+P10,Fényképes/szöveges poszt,P10K4,"A saját tulajdonom után még külön büntetőadót is? Kösz, nem.",negative,,,"Lakások állnak üresen, miközben sokan alig találnak megfizethető albérletet. 🏠
 
 A tartósan üresen álló második és további lakásokra különadót vezetnék be, a bevételt pedig önkormányzati bérlakások felújítására és építésére fordítanám.
 
 A lakás ne csak befektetés legyen, hanem otthon is.","A képen egy társasház több sötét, üres ablakkal, előtte pedig egy lakást kereső fiatal pár vagy család látható. A vizuális kontraszt az üres ingatlanok és a lakhatási nehézségek közötti feszültséget jeleníti meg.",,Képes/szöveges poszt; a tartósan üres második és további lakások megadóztatását támogatja.,,,,,,,,,,,,negative,0.5800133347511292,neutral,0.8005162477493286,neutral,True,False,False,False,True,False,True,False,False
-P11,Szöveges poszt,P11K8,"36 óra négy nap alatt napi 9 óra, az azért nem feltétlenül lazulás. 🤔",neutral,,szintetikus komment,"Próbáljuk ki, nem csak beszéljünk róla. ⏱️
+P11,Szöveges poszt,P11K8,"36 óra négy nap alatt napi 9 óra, az azért nem feltétlenül lazulás. 🤔",neutral,,,"Próbáljuk ki, nem csak beszéljünk róla. ⏱️
 
 Az önkormányzati hivatalban 6 hónapos kísérleti programot indítanék négynapos, heti 36 órás munkarenddel, változatlan fizetés mellett.
 
 Ha a szolgáltatások színvonala nem romlik, érdemes lehet hosszabb távon is megtartani.",,,Szöveges poszt; egy önkormányzati négynapos munkahét pilotprogramját támogatja.,,,,,,,,,,,,neutral,0.54084312915802,negative,0.6246486902236938,negative,True,False,False,False,True,False,True,False,False
-P13,Fényképes/szöveges poszt,P13K9,"Szélenergia igen, de azért ne az legyen, hogy minden engedélyt automatikusan átengednek.",neutral,,szintetikus komment,"Több hazai, tiszta energiára van szükségünk. 🌬️⚡
+P13,Fényképes/szöveges poszt,P13K9,"Szélenergia igen, de azért ne az legyen, hogy minden engedélyt automatikusan átengednek.",neutral,,,"Több hazai, tiszta energiára van szükségünk. 🌬️⚡
 
 Ésszerű védőtávolságok és helyi egyeztetés mellett enyhíteni kellene a szélerőművek telepítésének szabályait.
 
 Nem mindenhová kell szélturbina, de ahol alkalmas a terület, ne tiltások akadályozzák a fejlesztést.","A képen mezőgazdasági terület mellett több szélturbina látható távolabbról, rendezett tájképi környezetben. A kép a megújuló energiatermelést és a vidéki térségekben elhelyezett szélerőművek témáját jeleníti meg.",,Képes/szöveges poszt; a szélerőművek telepítési szabályainak enyhítését támogatja megfelelő korlátok mellett.,,,,,,,,,,,,neutral,0.7175168395042419,negative,0.8271740078926086,negative,True,False,False,False,True,False,True,False,False
-P15,Videós poszt,P15K10,"Én 24 évesen örülnék neki, a 26 éves haverom meg már hirtelen túl öreg lenne 😅",neutral,,szintetikus komment,"A fiatalokról ne csak beszéljünk, kapjanak valódi döntési lehetőséget is. 🗳️
+P15,Videós poszt,P15K10,"Én 24 évesen örülnék neki, a 26 éves haverom meg már hirtelen túl öreg lenne 😅",neutral,,,"A fiatalokról ne csak beszéljünk, kapjanak valódi döntési lehetőséget is. 🗳️
 
 Évente 100 millió forintos ifjúsági részvételi költségvetést hoznék létre, amelynek felhasználásáról a 16–25 év közötti helyiek szavazhatnának.
 

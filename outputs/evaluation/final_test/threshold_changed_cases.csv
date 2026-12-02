@@ -68,32 +68,32 @@ Csak erős baloldal tudja képviselni a magyar vidéket.
 
 Erős baloldal!
 Erős magyar vidék! 💙","A képen kültéri, téli környezetben két férfi beszélget egy idősebb nővel. Az egyik férfi szórólapot tart a kezében. A jelenet személyes választói találkozást, vidéki kampányhelyzetet és nyugdíjasokat érintő társadalmi témát sugall.",,Képes poszt; a kép tartalma manuális szöveges leírásként kerül tárolásra.,,,,,,,,,,,,positive,0.5030151605606079,positive,0.37924519181251526,neutral,True,True,False,False,False,False,True,False,True
-P7,Szöveges poszt,P7K5,"A tanár tanítson érdekesen, ne a telefont hibáztassa mindenért.",negative,,szintetikus komment,"Tanítási időben a telefon helye ne a padon legyen. 📵
+P7,Szöveges poszt,P7K5,"A tanár tanítson érdekesen, ne a telefont hibáztassa mindenért.",negative,,,"Tanítási időben a telefon helye ne a padon legyen. 📵
 
 Támogatom, hogy az iskolákban a diákok a tanítás kezdetén zárt szekrényben helyezzék el a mobiltelefonjukat, és csak indokolt esetben használhassák azt.
 
 A figyelem az órán legyen, ne a kijelzőn.",,,Szöveges poszt; az iskolai mobiltelefon-használat korlátozását támogatja.,,,,,,,,,,,,neutral,0.4439009130001068,positive,0.5659483671188354,neutral,False,False,False,False,False,False,False,False,False
-P7,Szöveges poszt,P7K8,"Én is túléltem suli alatt telefon nélkül, de azért a világ nem állt meg 2005-ben. 🤷‍♂️",neutral,,szintetikus komment,"Tanítási időben a telefon helye ne a padon legyen. 📵
+P7,Szöveges poszt,P7K8,"Én is túléltem suli alatt telefon nélkül, de azért a világ nem állt meg 2005-ben. 🤷‍♂️",neutral,,,"Tanítási időben a telefon helye ne a padon legyen. 📵
 
 Támogatom, hogy az iskolákban a diákok a tanítás kezdetén zárt szekrényben helyezzék el a mobiltelefonjukat, és csak indokolt esetben használhassák azt.
 
 A figyelem az órán legyen, ne a kijelzőn.",,,Szöveges poszt; az iskolai mobiltelefon-használat korlátozását támogatja.,,,,,,,,,,,,neutral,0.5904058814048767,positive,0.48669591546058655,neutral,True,False,True,False,True,False,False,True,False
-P8,Fényképes poszt,P8K8,"Jól hangzik, de attól még nem lesz átláthatóbb, ha 200 oldalas szerződéseket feltöltenek. 🤔",neutral,,szintetikus komment,"A közpénz útja legyen mindenki számára követhető. 🔎
+P8,Fényképes poszt,P8K8,"Jól hangzik, de attól még nem lesz átláthatóbb, ha 200 oldalas szerződéseket feltöltenek. 🤔",neutral,,,"A közpénz útja legyen mindenki számára követhető. 🔎
 
 Minden 5 millió forint feletti önkormányzati szerződést egy kereshető, könnyen használható online adatbázisban kellene közzétenni.
 
 Aki közpénzt költ, annak nincs mit titkolnia.","A képen egy laptop kijelzőjén táblázatos, kereshető adatbázis látható szerződéses összegekkel és dátumokkal. A háttérben önkormányzati épület vagy hivatalos környezet jelenik meg. A kép az átláthatóság és a közpénzek nyilvánosságának témáját erősíti.",,Képes poszt; az önkormányzati szerződések nagyobb nyilvánosságát támogatja.,,,,,,,,,,,,negative,0.48999449610710144,negative,0.4971059262752533,neutral,False,False,True,False,False,True,False,True,False
-P9,Videós poszt,P9K8,"Nekem tetszik a sétálós rész, de az esős novemberben már kevésbé látom magam előtt. 🤷",neutral,,szintetikus komment,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
+P9,Videós poszt,P9K8,"Nekem tetszik a sétálós rész, de az esős novemberben már kevésbé látom magam előtt. 🤷",neutral,,,"Hétvégén adjuk vissza a főteret az embereknek. 🌳🚶
 
 A belvárosi főtér szombaton és vasárnap legyen részben autómentes: több terasz, több zöldfelület, több hely a gyalogosoknak és a családoknak.
 
 Nem az autósok ellen, hanem egy élhetőbb városért.",,"A videó egy forgalmas belvárosi főteret mutat, majd vizualizációval vagy vágóképekkel azt, hogyan nézne ki ugyanaz a tér kevesebb autóval, több fával, padokkal, teraszokkal és gyalogosokkal. A narráció a hétvégi részleges autómentesítés mellett érvel.",Videós poszt; a hétvégi részleges autómentes főtér ötletét támogatja.,,,,,,,,,,,,neutral,0.6617621779441833,negative,0.4928848147392273,neutral,True,False,True,False,True,False,False,True,False
-P11,Szöveges poszt,P11K4,Négynapos hét ugyanannyi pénzért? A versenyszférában ezt meséljék el. 🤡,negative,,szintetikus komment,"Próbáljuk ki, nem csak beszéljünk róla. ⏱️
+P11,Szöveges poszt,P11K4,Négynapos hét ugyanannyi pénzért? A versenyszférában ezt meséljék el. 🤡,negative,,,"Próbáljuk ki, nem csak beszéljünk róla. ⏱️
 
 Az önkormányzati hivatalban 6 hónapos kísérleti programot indítanék négynapos, heti 36 órás munkarenddel, változatlan fizetés mellett.
 
 Ha a szolgáltatások színvonala nem romlik, érdemes lehet hosszabb távon is megtartani.",,,Szöveges poszt; egy önkormányzati négynapos munkahét pilotprogramját támogatja.,,,,,,,,,,,,neutral,0.6931739449501038,negative,0.5476511120796204,neutral,False,True,False,True,False,False,False,False,True
-P14,Fényképes poszt,P14K8,"Hasznos lehet, bár attól még rossz érzés lesz azt látni, hogy 74 nap. 😕",neutral,,szintetikus komment,"A betegnek joga van tudni, mennyit kell várnia. 🏥
+P14,Fényképes poszt,P14K8,"Hasznos lehet, bár attól még rossz érzés lesz azt látni, hogy 74 nap. 😕",neutral,,,"A betegnek joga van tudni, mennyit kell várnia. 🏥
 
 A kórházak és szakrendelők tegyék közzé online az aktuális várakozási időket és a következő szabad időpontokat.
 
